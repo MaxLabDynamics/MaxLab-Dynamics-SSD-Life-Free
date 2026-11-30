@@ -122,7 +122,6 @@ Replace YOUR-USERNAME with your account. Keep the third-party license and
 matching source archive when distributing the bundled SMART executable.
 The application code is MIT licensed; smartmontools remains separately
 licensed. See LICENSE and THIRD_PARTY.md.
-This app is in early development. Bugs, glitches, and compatibility issues are possible. See the license(https://github.com/MaxLabDynamics/photoshop-ico-exporter/blob/main/LICENSE.md) for the warranty and liability terms.
 
 ## References
 
